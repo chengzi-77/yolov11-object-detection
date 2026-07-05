@@ -1,0 +1,8 @@
+path: D:/ultralytics-8.3.86/datasets #dataset root directory
+train: images/train
+val: images/val
+test: #test images
+
+names:
+  0: mingren
+  1: daitu
